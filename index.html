@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gopika P K – Full Stack Developer</title>
+<meta name="claude:search" content="A personal portfolio for a PHP Laravel and React full stack developer. A pinned polaroid photo swings onto a blueprint whiteboard, followed by an animated payment-flow diagram, a scroll-drawn career timeline, skill sticky notes including AI and RAG work, projects and contact details. Light and dark modes. Developer resume site, CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="intro">
+    <p class="hello">Hi, I’m</p>
+    <h1>Gopika P K</h1>
+    <p class="role">I work as a <span id="type"></span><span class="caret"></span></p>
+    <p class="lede">Three years building and supporting production web apps — Laravel backends, React frontends, payment gateways and REST APIs — plus AI work on RAG-powered test generation.</p>
+    <div class="cta"><a class="btn" href="mailto:gopikachandranpk@gmail.com">Email me</a><a class="btn ghost" href="#work">See my experience</a></div>
+  </div>
+  <figure class="polaroid">
+    <span class="tape"></span>
+    <img src="/gopika.jpg" alt="Portrait of Gopika P K" width="640" height="716">
+    <figcaption>Open to developer roles</figcaption>
+  </figure>
+  <svg class="scribble" viewBox="0 0 160 90" aria-hidden="true"><path d="M150 10 C110 0 40 20 30 70 M18 55 L30 72 L46 58"/></svg>
+</header>
+
+<main>
+  <section class="stats">
+    <div><b data-n="3">0</b><span>years building web apps</span></div>
+    <div><b data-n="4">0</b><span>companies worked with</span></div>
+    <div><b data-n="5">0</b><span>projects shipped</span></div>
+  </section>
+
+  <section class="how">
+    <h2>How I build a payment flow</h2>
+    <div class="how-grid">
+  <svg class="flow" viewBox="0 0 420 380" aria-label="An order goes to the payment gateway, pending payments are verified, and the order is marked paid">
+    <g class="lines">
+      <path id="p" d="M110 60 H300 V150 L210 210 L120 150 V270 H300"/>
+      <path d="M210 210 V300"/>
+    </g>
+    <g class="nodes">
+      <rect x="30" y="35" width="150" height="50" rx="10"/><text x="105" y="66">Create order</text>
+      <rect x="230" y="35" width="150" height="50" rx="10"/><text x="305" y="66">Gateway API</text>
+      <path class="dia" d="M210 160 L262 210 L210 260 L158 210Z"/><text x="210" y="215">Pending?</text>
+      <rect x="40" y="250" width="130" height="44" rx="10"/><text x="105" y="277">Verify &amp; retry</text>
+      <rect class="ok" x="240" y="250" width="140" height="44" rx="22"/><text x="310" y="277">Order paid</text>
+    </g>
+    <circle r="6" class="dot"><animateMotion dur="6s" repeatCount="indefinite" begin="2s"><mpath href="#p"/></animateMotion></circle>
+  </svg>
+      <p>At FPLE I owned deposit, withdrawal and payment-gateway workflows end to end: order creation, pending states, response validation, order-ID matching and database updates. Every branch gets handled, because money can’t go missing.</p>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Where I’ve worked</h2>
+    <ol class="timeline">
+      <li><time>Jun – Oct 2026</time><h3>Software Developer, TestUnity</h3><p>Built Laravel APIs, business logic and role-based access, and worked on AI-powered QA in TypeScript: RAG, embeddings, semantic search, Intelligent Boundary Value Analysis and Smart Test Selection.</p></li>
+      <li><time>Jun 2024 – May 2026</time><h3>PHP Developer, FPLE Technology</h3><p>Developed production Laravel apps, RESTful APIs and payment workflows, optimised MySQL queries and handled root-cause analysis and releases in Agile sprints.</p></li>
+      <li><time>Jan – May 2024</time><h3>Developer Intern, Ecaret Solutions</h3><p>Integrated third-party REST APIs and resolved production-level issues.</p></li>
+      <li><time>Sep – Dec 2023</time><h3>Developer Intern, V4C Solution</h3><p>Built PHP modules for authentication, data processing and CRUD, and UI components in HTML and Flutter.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What I bring to the table</h2>
+    <div class="board">
+      <p>Laravel &amp; MVC architecture</p><p>REST API development</p><p>Payment gateway integration</p><p>React.js components</p><p>MySQL &amp; query optimisation</p><p>Auth &amp; role-based access</p><p>Production debugging</p><p>Agile &amp; Scrum</p><p class="ai">RAG pipelines</p><p class="ai">Embeddings &amp; vector search</p><p class="ai">Semantic search</p><p class="ai">LLM test generation</p><p class="ai">Generate-Critique-Revise</p>
+    </div>
+    <p class="tools">PHP · Laravel · React.js · Next.js · TypeScript · JavaScript · MySQL · MongoDB · REST APIs · Docker · Git · AWS · Jira · Cursor · GitHub Copilot</p>
+  </section>
+
+  <section>
+    <h2>Things I’ve built</h2>
+    <div class="projects">
+      <article><h3>TestCopilot</h3><p>AI QA platform that generates test cases from requirement docs using RAG, semantic search and a Generate-Critique-Revise loop that improves its own output.</p><small>TypeScript, Next.js, Node.js, LLMs</small></article>
+      <article><h3>Vocational Training Platform</h3><p>Separate portals for students, universities, companies and admins — enrolment, internships, documents and reports with role-based access.</p><small>Laravel, MySQL, Docker, AJAX</small></article>
+      <article><h3>Veterinary Management System</h3><p>Appointments, client management and medical records with authentication and transactional consistency.</p><small>Laravel, MySQL, Flutter</small></article>
+      <article><h3>Food Ordering App</h3><p>Restaurant browsing, menu management and order placement with reusable components and client-side state.</p><small>React, REST APIs</small></article>
+      <article><h3>Streaming App</h3><p>Netflix-style movie browsing with search, categories and a responsive interface driven by live API data.</p><small>React, REST APIs</small></article>
+    </div>
+  </section>
+
+  <section class="edu">
+    <h2>Education</h2>
+    <p><b>MCA</b>, Nehru College of Management, Coimbatore (2022–2024)</p>
+    <p><b>BCA</b>, Chinmaya Arts and Science College, Kannur (2019–2022)</p>
+  </section>
+</main>
+
+<footer>
+  <h2>Let’s build something.</h2>
+  <p>Based in Bangalore and open to PHP Laravel, full stack and React roles.</p>
+  <div class="cta"><a class="btn" href="mailto:gopikachandranpk@gmail.com">gopikachandranpk@gmail.com</a><a class="btn ghost" href="tel:+917356101378">+91 73561 01378</a><a class="btn ghost" href="https://linkedin.com/in/gopika-p-k" target="_blank" rel="noopener">LinkedIn</a></div>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
